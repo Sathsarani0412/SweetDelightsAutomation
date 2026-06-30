@@ -1,0 +1,14 @@
+target/
+reports/
+screenshots/
+test-output/
+
+*.log
+
+.classpath
+.project
+.settings/
+
+bin/
+
+*.iml
